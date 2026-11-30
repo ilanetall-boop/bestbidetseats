@@ -1059,6 +1059,16 @@
       "minutes": 12,
       "date": "2026-11-30",
       "featured": true
+    },
+    {
+      "slug": "bidet-seats-with-app-and-bluetooth-control",
+      "title": "Bidet Seats With App and Bluetooth Control: What's Actually Behind the Feature",
+      "description": "Only one listing in our catalogue pairs a Bluetooth app with a 'foam shield' and a fragrance dispenser. What those three features add over a plain wireless remote, measured against two similarly priced seats that skip all three.",
+      "category": "Honest take",
+      "hero": "hero-bidet-seats-with-app-and-bluetooth-control",
+      "minutes": 14,
+      "date": "2026-12-01",
+      "featured": true
     }
   ]
 }
