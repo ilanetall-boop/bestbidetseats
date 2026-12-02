@@ -29,7 +29,8 @@ back to network-average quality.
 - Head: unique title + meta description, canonical `https://<domain>/<slug>`,
   the 5 favicon links, `theme-color #08191C`, OG tags.
 - JSON-LD: `Article` (author, datePublished) + `FAQPage` (3-4 real FAQs from the body);
-  `HowTo` for install-type guides; `ItemList` with REAL `AggregateRating` for mini-roundups.
+  `HowTo` for install-type guides; `ItemList` with REAL `AggregateRating` for mini-roundups — never `offers`, `price` or
+  `priceRange` (zero exact prices).
 - Hero `<img>` at top: `loading="eager" fetchpriority="high"`, width/height set.
 - Product images: `/images/amazon-<ASIN>.webp`, `loading="lazy"`.
 - Amazon links: `https://www.amazon.com/dp/<ASIN>?tag=<affiliate_tag>` with
@@ -47,9 +48,31 @@ back to network-average quality.
   Include one honest no-testing-lab line.
 - Owner sentiment is paraphrased WITHOUT quotation marks, introduced as
   "The theme that repeats across owner reviews: …". Never fake a verbatim quote.
-- Only the supplied ratings/counts. Energy/savings math must state its assumptions.
+- Only the supplied ratings/counts. Energy/savings math must state its assumptions and never
+  use a product's price (zero exact prices).
   Health-adjacent points framed as general information, never medical advice.
 - Internal links: to `/` and 3-5 sibling articles in context + a "Keep reading" block.
+
+## Zero exact prices (Amazon Associates compliance — since 2026-12-02)
+
+Amazon put the account on notice (Issue Code 83441-US): a page may not show an Amazon price that
+can be older than 24 hours. This site therefore shows NO Amazon price at all.
+
+- No dollar amount anywhere on the page: prose, headings, captions, tables, FAQ, `<title>`, meta
+  description, OG tags, JSON-LD. Not "$29.99", not "$378", not "about $200", not spelled out
+  ("twelve dollars").
+- No price chip, no "Price" label, no "Price" table column, no JSON-LD `offers`, `price` or
+  `priceRange`. The buy button keeps its "Check price" text.
+- No price gaps or derived costs ("$20 apart", "$60 more", "saves $65", "$15 each", "$1.20 per
+  bottle", "twice the price"), no payback or cost-per-use math built on a product's price, and no
+  "same price" / "identical price" claims: they hinge on figures that change daily.
+- Describe value RELATIVELY: "the least expensive of the five", "the priciest pick here", "close in
+  price to the X", "noticeably more expensive than the Y".
+- Allowed: round budget thresholds that name a category ("under $100", "between $150 and $250",
+  "$1,000 and up") — and only for products that fit it today — and household running costs that
+  are not product prices (electricity per kWh, water per year), with the assumption stated.
+- Enforced, not just asked: `premium-daily.js` checks the finished file against
+  `scripts/lib/sans-prix.js` and refuses to publish an article that still shows an exact price.
 
 ## Verification gate (non-negotiable)
 
