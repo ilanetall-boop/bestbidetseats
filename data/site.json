@@ -1079,6 +1079,16 @@
       "minutes": 12,
       "date": "2026-12-02",
       "featured": true
+    },
+    {
+      "slug": "gaicom-fourth-model-vs-the-original-lineup",
+      "title": "GAICOM's Fourth Elongated Seat: How It Compares to the Brand's Original Three",
+      "description": "Our GAICOM lineup review covered three seats. A fourth elongated model didn't make that review. What it actually adds over the two cheaper siblings it sits closest to in price.",
+      "category": "Comparison",
+      "hero": "hero-gaicom-fourth-model-vs-the-original-lineup",
+      "minutes": 12,
+      "date": "2026-12-03",
+      "featured": true
     }
   ]
 }
