@@ -1089,6 +1089,16 @@
       "minutes": 12,
       "date": "2026-12-03",
       "featured": true
+    },
+    {
+      "slug": "installing-a-bidet-seat-on-a-wall-hung-toilet",
+      "title": "Installing a Bidet Seat on a Wall-Hung Toilet: What's Different",
+      "description": "A wall-hung bowl has no tank to brace against and often no outlet within reach behind the wall. The slim, non-electric options that clear a concealed tank, and the one measurement that decides whether a seat fits at all.",
+      "category": "How-to",
+      "hero": "hero-installing-a-bidet-seat-on-a-wall-hung-toilet",
+      "minutes": 14,
+      "date": "2026-12-04",
+      "featured": true
     }
   ]
 }
