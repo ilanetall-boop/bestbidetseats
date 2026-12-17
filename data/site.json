@@ -1199,6 +1199,16 @@
       "minutes": 13,
       "date": "2026-12-17",
       "featured": true
+    },
+    {
+      "slug": "brondell-le99-round-vs-elongated-bowl-shape",
+      "title": "Brondell LE99: Round vs Elongated, Does the Bowl Shape Change Anything Else?",
+      "description": "Brondell sells the LE99 in both round and elongated versions. We compare the feature lists side by side to see whether anything besides the seat's shape actually differs.",
+      "category": "Comparison",
+      "hero": "hero-brondell-le99-round-vs-elongated-bowl-shape",
+      "minutes": 11,
+      "date": "2026-12-18",
+      "featured": true
     }
   ]
 }
