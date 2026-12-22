@@ -129,7 +129,7 @@ write('index.html', newIdx);
 /* ---------------- 3. sitemap.xml ---------------- */
 const urls = [
   ...SITE.static_pages.map(p => ({ loc: `${SITE.base_url}/${p.path}`.replace(/\/$/, '') + (p.path === '' ? '/' : ''), lastmod: today(), priority: p.priority })),
-  ...ARTICLES.map(a => ({ loc: `${SITE.base_url}/${a.slug}`, lastmod: a.date, priority: '0.8' }))
+  ...ARTICLES.map(a => ({ loc: `${SITE.base_url}/${a.slug}`, lastmod: a.updated || a.date, priority: '0.8' }))
 ];
 const sm = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   urls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${u.lastmod}</lastmod><priority>${u.priority}</priority></url>`).join('\n') + `\n</urlset>\n`;
