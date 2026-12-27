@@ -1301,6 +1301,16 @@
       "minutes": 12,
       "date": "2026-12-27",
       "featured": true
+    },
+    {
+      "slug": "delta-refresh-ladder-non-electric-to-premium",
+      "title": "Delta's Refresh Ladder, Start to Finish: Non-Electric, Standard and Premium",
+      "description": "Delta Faucet sells the Refresh in three tiers, from a non-electric dual-nozzle seat to a heated electric Premium model. What actually changes climbing from one end of the ladder to the other.",
+      "category": "Comparison",
+      "hero": "hero-delta-refresh-ladder-non-electric-to-premium",
+      "minutes": 13,
+      "date": "2026-12-28",
+      "featured": true
     }
   ]
 }
