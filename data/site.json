@@ -1321,6 +1321,16 @@
       "minutes": 14,
       "date": "2026-12-29",
       "featured": true
+    },
+    {
+      "slug": "toto-washlet-lineup-reviewed",
+      "title": "TOTO Washlet Lineup, Reviewed: From Entry SoftClose to the C5",
+      "description": "TOTO's Washlet name covers everything from a basic heated seat to a PREMIST, self-cleaning flagship. Here's what actually changes as you move up the line.",
+      "category": "Roundup",
+      "hero": "hero-toto-washlet-lineup-reviewed",
+      "minutes": 14,
+      "date": "2026-12-30",
+      "featured": true
     }
   ]
 }
