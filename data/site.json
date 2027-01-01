@@ -1351,6 +1351,16 @@
       "minutes": 13,
       "date": "2027-01-01",
       "featured": true
+    },
+    {
+      "slug": "brondell-lt89-round-vs-elongated",
+      "title": "Brondell's LT89: Round and Elongated, What Actually Differs",
+      "description": "Brondell's entry-level electric Swash seat comes in both bowl shapes. We line up both listings to see whether anything besides the bowl changes.",
+      "category": "Comparison",
+      "hero": "hero-brondell-lt89-round-vs-elongated",
+      "minutes": 11,
+      "date": "2027-01-02",
+      "featured": true
     }
   ]
 }
